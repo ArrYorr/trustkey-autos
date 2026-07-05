@@ -1,0 +1,38 @@
+<svg width="680" height="420" viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg">
+<title>TrustKey Autos logo</title>
+<desc>A shield badge containing a key shape merged with a steering wheel, in navy and gold, with the wordmark TrustKey Autos below.</desc>
+<defs>
+<clipPath id="shieldClip">
+<path d="M340 60 L460 95 V210 C460 280 405 330 340 355 C275 330 220 280 220 210 V95 Z"/>
+</clipPath>
+</defs>
+
+<rect x="0" y="0" width="680" height="420" rx="16" fill="#0B1E3D"/>
+
+<path d="M340 60 L460 95 V210 C460 280 405 330 340 355 C275 330 220 280 220 210 V95 Z"
+fill="#0F2747" stroke="#D4A857" stroke-width="2.5"/>
+
+<g clip-path="url(#shieldClip)">
+<circle cx="340" cy="195" r="62" fill="none" stroke="#D4A857" stroke-width="6"/>
+<g stroke="#D4A857" stroke-width="6">
+<line x1="340" y1="133" x2="340" y2="155"/>
+<line x1="340" y1="235" x2="340" y2="257"/>
+<line x1="278" y1="195" x2="300" y2="195"/>
+<line x1="380" y1="195" x2="402" y2="195"/>
+<line x1="296" y1="151" x2="311" y2="166"/>
+<line x1="369" y1="224" x2="384" y2="239"/>
+<line x1="384" y1="151" x2="369" y2="166"/>
+<line x1="311" y1="224" x2="296" y2="239"/>
+</g>
+<circle cx="340" cy="195" r="14" fill="#0F2747" stroke="#D4A857" stroke-width="6"/>
+<rect x="334" y="209" width="12" height="46" rx="3" fill="#D4A857"/>
+<rect x="346" y="231" width="14" height="8" rx="2" fill="#D4A857"/>
+<rect x="346" y="245" width="10" height="6" rx="2" fill="#D4A857"/>
+</g>
+
+<path d="M340 60 L460 95 V210 C460 280 405 330 340 355 C275 330 220 280 220 210 V95 Z"
+fill="none" stroke="#D4A857" stroke-width="2.5"/>
+
+<text x="340" y="392" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="600" fill="#F5EFE0" letter-spacing="1">TrustKey Autos</text>
+<text x="340" y="412" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#D4A857" letter-spacing="3">DRIVEN BY TRUST</text>
+</svg>
