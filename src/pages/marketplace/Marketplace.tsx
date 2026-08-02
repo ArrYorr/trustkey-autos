@@ -27,9 +27,9 @@ export default function Marketplace() {
         <p className="text-gray-400">Browse our vetted selection from verified sellers.</p>
       </div>
 
-      <div className="flex gap-8">
+      <div className="flex flex-col sm:flex-row gap-8">
         {/* Sidebar Filters */}
-        <aside className="w-64 flex-shrink-0 space-y-6">
+        <aside className="w-full sm:w-64 flex-shrink-0 space-y-6">
           <div className="space-y-4">
             <label className="block text-sm font-medium text-gray-300">Make</label>
             <select

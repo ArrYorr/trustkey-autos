@@ -17,18 +17,18 @@ export default function VehicleDetails() {
   const formattedPrice = new Intl.NumberFormat('en-NG', {
     style: 'currency',
     currency: 'NGN',
-    maximumFractionDigits: 0
+    maximumFractionDigits: 0,
   }).format(car.price)
 
   return (
-    <div className="min-h-screen bg-[#0f1b2e] text-white p-8">
-      <Link to="/marketplace" className="mb-6 inline-block text-[#d4af37] hover:text-white">
+    <div className="min-h-screen bg-[#0f1b2e] text-white p-4 sm:p-8">
+      <Link to="/marketplace" className="mb-4 sm:mb-6 inline-block text-[#d4af37] hover:text-white">
         &larr; Back to Marketplace
       </Link>
 
-      <div className="max-w-4xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div className="max-w-4xl mx-auto space-y-6 sm:grid sm:grid-cols-1 sm:lg:grid-cols-2 sm:gap-8">
         {/* Image */}
-        <div className="relative h-[400px] lg:h-[500px]">
+        <div className="relative h-[300px] sm:h-[400px] lg:h-[500px]">
           <img
             src={car.imageUrl}
             alt={`${car.year} ${car.make} ${car.model}`}
@@ -40,8 +40,8 @@ export default function VehicleDetails() {
         </div>
 
         {/* Details */}
-        <div className="space-y-6">
-          <h1 className="text-3xl font-bold">{car.make} {car.model}</h1>
+        <div className="space-y-5">
+          <h1 className="text-3xl md:text-4xl font-bold">{car.make} {car.model}</h1>
           <p className="text-xl text-[#d4af37]">{formattedPrice}</p>
 
           <div className="space-y-4 text-gray-300">
@@ -65,7 +65,7 @@ export default function VehicleDetails() {
           </div>
 
           {/* Additional details - can be extended */}
-          <div className="border-t border-gray-800 pt-6">
+          <div className="border-t border-gray-800 pt-5">
             <h2 className="text-lg font-semibold mb-4">Vehicle Overview</h2>
             <p className="text-gray-400">
               This {car.year} {car.make} {car.model} offers a blend of performance, luxury, and reliability.
@@ -73,10 +73,10 @@ export default function VehicleDetails() {
             </p>
           </div>
 
-          <div className="mt-8">
+          <div className="mt-6 sm:mt-8">
             <Link
               to="/marketplace"
-              className="inline-block bg-[#d4af37] text-[#0f1b2e] px-6 py-3 rounded-lg font-medium hover:bg-[#b8860b] transition-colors"
+              className="w-full inline-block bg-[#d4af37] text-[#0f1b2e] px-5 py-3 rounded-lg font-medium text-center hover:bg-[#b8860b] transition-colors"
             >
               Browse More Vehicles
             </Link>
